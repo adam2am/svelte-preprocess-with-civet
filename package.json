@@ -134,5 +134,9 @@
     "typescript": {
       "optional": true
     }
+  },
+  "homepage": "https://github.com/adam2am/svelte-preprocess-with-civet",
+  "bugs": {
+    "url": "https://github.com/adam2am/svelte-preprocess-with-civet/issues"
   }
 }
